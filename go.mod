@@ -2,7 +2,7 @@ module github.com/go-rotini/recon
 
 go 1.26.0
 
-toolchain go1.26.10
+toolchain go1.27.5
 
 require (
 	github.com/go-rotini/dotenv v1.0.3
